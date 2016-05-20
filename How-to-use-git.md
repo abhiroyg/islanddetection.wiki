@@ -9,6 +9,7 @@
 ## How to use this repository
 **Note:** All of the below instructions are to be executed in command line.
 
+### Download
 Since I have added you guys as collaborators.
 
 1. Do the following in the directory where you want to download this project. The command will create a folder for you
@@ -30,6 +31,8 @@ and will keep all the stuff in it there.
 
 1. Some of the commands would need you to enter your username/email and password. Enter them.
 1. Now, you have the repository setup on your system/laptop/computer/desktop.
+
+### Make changes in the files you created
 1. If you make any changes in the files you added or you created new files or you deleted the files you added.
    Do `git status` and you can see the files that are changed/deleted.
    
@@ -42,3 +45,21 @@ and will keep all the stuff in it there.
     1. `git add <filename>` (or) `git add <filename> <filename>` (or) `git add <foldername>`
     1. `git commit -m "<some message describing the changes you are about to push>"`
     1. `git push origin master` - note that there is no `-u` now. That is only one-time thing. This is every time thing.
+
+### Make changes in the files someone else created
+1. Make sure you committed all the code in the current branch. Its name is `master` by default.
+1. Now, create a new branch by `git checkout -b <branch name>`.
+1. Make all the changes you want to do.
+1. Do `git diff` to review the changes you did.
+1. Do `git add <filename>` to add the files.
+1. Do `git commit -m "<some message>"`
+1. Do `git push -u origin master` - note the `-u`.
+1. Now, go to github, you will generally see a yellow background line asking you to `Create pull request` kind of stuff. Follow the steps and do it. - This is how you create a pull request for the branch that has your changes - basic. There are more ways.
+1. You can comment on the pull request to write more stuff.
+
+### To ask questions, make comments, notes on code.
+1. Browse through the code to the file, on which you want to comment.
+1. You can see a little `+` button when you hover over the lines. Click on it and make comments.
+
+### Create issues.
+1. Go to the `issue` tab and click on `New issue` and create one.
