@@ -1,0 +1,1 @@
+Git is a source control software. You can store your code using git. You can restore the previously stored code (main use). Multiple people can work on the same code at same time (by using branches and pull requests).
