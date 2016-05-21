@@ -33,6 +33,8 @@ and will keep all the stuff in it there.
 1. Now, you have the repository setup on your system/laptop/computer/desktop.
 
 ### Make changes in the files you created
+Always do `git pull origin <branch name>` every day before you start working on that branch and also every time before you `push` to that branch. This is only if more than one person is working on that branch.
+
 1. If you make any changes in the files you added or you created new files or you deleted the files you added.
    Do `git status` and you can see the files that are changed/deleted.
    
